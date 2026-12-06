@@ -12,9 +12,10 @@ jobs:
     timeout-minutes: 90
 
     steps:
-      - name: Check out FlClash v0.9.5 and submodules
+      - name: Check out official FlClash v0.9.5 source and submodules
         uses: actions/checkout@v4
         with:
+          repository: concord-net/FlClash
           ref: v0.9.5
           submodules: recursive
           fetch-depth: 0
